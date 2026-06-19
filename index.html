@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    
+
+    <div class="weather-card">
+       
+
+        <h1>Weather App</h1>
+
+        <!-- Search Box -->
+
+        <div class="search-box">
+
+            <input
+            type="text"
+            placeholder="Enter city name"
+            id="city-input">
+
+            <button id="search-btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+        </div>
+
+        <!-- Weather Info -->
+
+        <div class="weather-info">
+
+            <img
+            src="https://openweathermap.org/img/wn/01d@2x.png"
+            alt="weather icon"
+            id="weather-icon">
+
+            <h2 id="temperature">
+                31°C
+            </h2>
+
+            <h3 id="city-name">
+                Chennai
+            </h3>
+
+            <p id="weather-desc">
+                Clear Sky
+            </p>
+
+        </div>
+
+        <!-- Weather Details -->
+
+        <div class="details">
+
+            <div class="detail-box">
+
+                <i class="fa-solid fa-water"></i>
+
+                <div>
+                    <h4>Humidity</h4>
+                    <p id="humidity">
+                        70%
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="detail-box">
+
+                <i class="fa-solid fa-wind"></i>
+
+                <div>
+                    <h4>Wind</h4>
+                    <p id="wind">
+                        12 km/h
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
